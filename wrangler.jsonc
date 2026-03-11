@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cf-social-stats-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-03-11",
+  "kv_namespaces": [
+    {
+      "binding": "SITES_CONFIG",
+      "id": "7294e359ebb74f83b7e76f1c63743c03"
+    }
+  ]
+}
